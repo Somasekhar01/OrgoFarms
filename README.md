@@ -8,9 +8,6 @@
 
 There are several ways of editing your application.
 
-Simply visit the [Lovable Project](https://react.app/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
 Follow these steps:
